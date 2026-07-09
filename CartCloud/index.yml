@@ -1,0 +1,25 @@
+apiVersion: v1
+entries:
+  Billing:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2025-06-28T22:16:34.269064285:30"
+    description: A Helm chart for Kubernetes
+    digest: 0022f9123430f6a97f0b29788b1a391697c70955a1c86f755e4513380ee5cc5b
+    name: Billing
+    type: application
+    urls:
+    - Billing-0.1.0.tgz
+    version: 0.1.0
+  Delivery:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-06-28T22:16:34.269357+05:30"
+    description: A Helm chart for Kubernetes
+    digest: e796027467c8a0bf033be2b54e6f41f1ac081258f96493bcf5ed252a522848fc
+    name: Delivery-0.1.0.tgz
+    type: application
+    urls:
+    - Delivery-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-06-28T22:16:34.269064285:30"
